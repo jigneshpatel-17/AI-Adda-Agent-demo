@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(curl -s \"localhost:4040/api/requests/http?limit=20\")",
+      "Bash(.venv/bin/python -c ' *)"
+    ]
+  }
+}
